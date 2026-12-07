@@ -44,6 +44,7 @@ skill.
 | Pluralsight | Broad tech-skills platform with expert-led courses and hands-on labs across cloud, security, and IT | Both — free trial; paid individual/enterprise plans | Filling specific topic gaps across a wide catalogue | https://www.pluralsight.com |
 | Coursera / edX | University- and company-backed MOOC platforms with courses, professional certificates, and degrees | Both — audit/preview free; certificates and programs paid | Structured, accredited intro courses and specialisations | https://www.coursera.org · https://www.edx.org |
 | SANS Institute | Premium instructor-led training across offence, defence, DFIR, cloud, and ICS; exam-prep partner for GIAC certs | Both — paid courses are the core; free webinars, whitepapers, posters, and tools | Employer-funded, deep, practitioner-grade training | https://www.sans.org |
+| CMD+CTRL Base Camp | Role-based software security training platform combining interactive courses, hands-on labs, and realistic cyber ranges across the software development life cycle (SDLC) | Paid — 7-day free trial available | Application security, secure coding, and software security skills for development and security teams | https://www.cmdnctrlsecurity.com/training/ |
 
 ## Hands-on hacking ranges (offensive)
 
@@ -59,6 +60,7 @@ Hosted vulnerable machines and challenges where you practise the attacker's pers
 | OffSec Proving Grounds | Pentest lab platform — PG Play (free, community machines) and PG Practice (paid, OffSec-designed, Windows/Linux/macOS) | Both — PG Play free; PG Practice paid | [OSCP](../certs/adjacent-certs/oscp.md)-style practice and exam warm-up | https://www.offsec.com/products/proving-grounds/ |
 | pwn.college | Free hands-on education (belt/dojo progression) maintained by a team at Arizona State University | Free | Binary exploitation and low-level fundamentals | https://pwn.college |
 | VulnHub | Library of downloadable, intentionally vulnerable VMs you run in your own isolated lab | Free | Fully offline practice in your [home lab](../certs/ceh/labs/building-a-ceh-lab.md) | https://www.vulnhub.com |
+| CMD+CTRL Cyber Range | Gamified cyber ranges featuring intentionally vulnerable applications, services, and cloud environments with realistic security challenges, automated scoring, and leaderboards | Paid — limited self-guided trial available with a business email | Practising application security, identifying vulnerabilities, and assessing hands-on security skills | https://www.cmdnctrlsecurity.com/training/cyber-range/ |
 
 ## Web security
 
@@ -218,3 +220,6 @@ flowchart TD
 - PayloadsAllTheThings — https://github.com/swisskyrepo/PayloadsAllTheThings
 - GTFOBins — https://gtfobins.org
 - LOLBAS — https://lolbas-project.github.io
+- CMD+CTRL Base Camp — https://www.cmdnctrlsecurity.com/training/
+- CMD+CTRL Cyber Range — https://www.cmdnctrlsecurity.com/training/cyber-range/
+- CMD+CTRL Cyber Range Trial — https://www.cmdnctrlsecurity.com/training/cyber-range/trial/
